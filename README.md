@@ -1,2 +1,3 @@
-# ultra-recommendation-engine-qcgn
-Automated issue comment bot repository
+# Ultra Recommendation Engine Qcgn
+
+Automated issue comment bot repository.
